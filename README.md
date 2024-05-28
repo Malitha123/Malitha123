@@ -3,7 +3,7 @@
 - 🌱 I’m currently working as a machine learning engineer and as a researcher
 - 💞️ I’m looking to collaborate on machine learning, computer vision and deep learning based projetcs
 - 📫 My complete profile is in https://malitha123.github.io/malitha/
-
+<!---
  [![GitHub Streak](https://streak-stats.demolab.com/?user=Malitha123)](https://git.io/streak-stats)
 
 <!---
