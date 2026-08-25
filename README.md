@@ -4,7 +4,7 @@ I'm a **Machine Learning Engineer and Data Scientist** with experience developin
 
 I completed my **PhD at the [University of Auckland](https://www.auckland.ac.nz/)**, where my research focused on **robust, uncertainty-aware, and scalable deep learning for bi-atrial segmentation from LGE-MRI in atrial fibrillation**. My work brings together medical image analysis, representation learning, uncertainty estimation, model calibration, and clinically meaningful evaluation.
 
-Alongside my research, I have worked on end-to-end machine learning systems involving **seismic waveform analysis, anomaly detection, CCTV video analytics, physiological signals, medical images, audio, and structured data**.
+Alongside my research, I have worked on end-to-end machine learning systems involving **seismic waveform analysis, anomaly detection, video analytics, physiological signals, medical images, audio, and structured data**.
 
 ## 🔬 Current Interests
 
